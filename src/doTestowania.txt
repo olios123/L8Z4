@@ -1,0 +1,19 @@
+Poprawne:
+
+(a K b)
+((a K b) A c)
+(N a)
+(N (a C (N b)))
+(((a C b) E c) K (N d))
+((a A (b K c)) E (N e))
+
+Niepoprawne:
+
+a K b
+(N a K b)
+(a A (b C))
+((a K) b)
+(N)
+((a A b) C)
+(a a b)
+(a K b c)

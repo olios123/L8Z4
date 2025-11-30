@@ -1,0 +1,32 @@
+C:\Users\olios\IdeaProjects\L8Z4\src>java L8Z4 "((a C b) E (N F))"
+Poprawna formula
+Zmienna 'a' występuje 1 raz/y
+Zmienna 'b' występuje 1 raz/y
+Spójnik 'C (Implikacja)' występuje 1 raz/y
+Spójnik 'N (Negacja)' występuje 1 raz/y
+Spójnik 'E (Równoważność)' występuje 1 raz/y
+W formule występuje 2 różnych zmiennych
+Zbiór zmiennych występujących w formule: [a, b]
+Zbiór spójników występujących w formule: [C, E, N]
+C:\Users\olios\IdeaProjects\L8Z4\src>java L8Z4a "((a C b) E (N F))"
+Poprawna formula
+Zmienna 'a' występuje 1 raz/y
+Zmienna 'b' występuje 1 raz/y
+
+C:\Users\olios\IdeaProjects\L8Z4\src>java L8Z4b "((a C b) E (N F))"
+Poprawna formula
+Spójnik 'E (Równoważność)' występuje 1 raz/y
+Spójnik 'C (Implikacja)' występuje 1 raz/y
+Spójnik 'N (Negacja)' występuje 1 raz/y
+
+C:\Users\olios\IdeaProjects\L8Z4\src>java L8Z4c "((a C b) E (N F))"
+Poprawna formula
+W formule występuje 2 różnych zmiennych
+
+C:\Users\olios\IdeaProjects\L8Z4\src>java L8Z4d "((a C b) E (N F))"
+Poprawna formula
+Zbiór zmiennych występujących w formule: [a, b]
+
+C:\Users\olios\IdeaProjects\L8Z4\src>java L8Z4e "((a C b) E (N F))"
+Poprawna formula
+Zbiór spójników występujących w formule: [C, E, N]
