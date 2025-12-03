@@ -303,7 +303,7 @@ public class L8Z4 {
 
 			case "all":
 			default:
-				// Wypisz wszstkie statystyki
+				// Wypisz wszystkie statystyki
 				wypiszStatystyki("a");
 				wypiszStatystyki("b");
 				wypiszStatystyki("c");
